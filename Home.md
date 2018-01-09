@@ -1,17 +1,5 @@
 ## Summary
 This plugin extends [Indigo](http://www.indigodomo.com) allowing it to send messages to [Slack](https://slack.com), optionally with attachments and file upload.
-## Requirements
-* [Indigo 7](http://www.indigodomo.com/index.html) or later, Indigo 6 Pro
-* A Slack Team is required. Register for an account at [Slack](https://slack.com) and set up a team
-* Optional: Create a Slack channel to be used for Slack Notify (recommended), or use one of the defaults
-
-## Installation
-* Download the ZIP file from the Plugin Store (or from the releases section on GitHub)
-* Unzip the file if it doesn't automatically unzip
-* On the computer running Indigo, double-click the file "Slack.indigoPlugin"
-* Follow the Indigo dialog and enable the plugin
-* The plugin should be visible in the Plugins drop-down menu as "Slack Notify"
-* Trouble?: Indigo help for the [installation process](http://www.indigodomo.com/docs/getting_started)
 
 ## Configuration
 ### Configure Plugin
