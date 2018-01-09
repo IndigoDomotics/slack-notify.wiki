@@ -14,26 +14,26 @@ This plugin extends [Indigo](http://www.indigodomo.com) allowing it to send mess
 * Trouble?: Indigo help for the [installation process](http://www.indigodomo.com/docs/getting_started)
 
 ## Configuration
-###Configure Plugin
+### Configure Plugin
 In the menu: Plugins->Slack Notify->Configure...
   
-####WebHook Token
+#### WebHook Token
   * Set up an incoming webhook integration by reading and following the link on: https://api.slack.com/incoming-webhooks
   * An URL should be generated and after services/ the series of numbers/letters is the token
   * Enter the above in the WebHook Token field
   
-####Slack Token
+#### Slack Token
   * Go [here](https://api.slack.com/web)
   * Under Authentication there should be a team Token
   * Enter the above in the Slack Token field
   
-####User ID
+#### User ID
   * Go to the following link, replacing the part after = with the slack token above
   * https://slack.com/api/users.list?token=replacewithSlackToken
   * Look for the series of letter/numbers after the line beginning with: "id":
   * Enter the above in the User ID field
   
-###Configure Notifications
+### Configure Notifications
   * The plugin will show under Type: Notification Actions under Actions as Slack Notify.
   * Once added to a TRIGGER, SCHEDULE or ACTION GROUPS, click on Edit Action Settings...
   * ... wait a second or two ... or three
