@@ -6,12 +6,12 @@ This plugin extends [Indigo](http://www.indigodomo.com) allowing it to send mess
 * Optional: Create a Slack channel to be used for Slack Notify (recommended), or use one of the defaults
 
 ## Installation
-* Download the ZIP file (look over there --->)
+* Download the ZIP file from the Plugin Store (or from the releases section on GitHub)
 * Unzip the file if it doesn't automatically unzip
 * On the computer running Indigo, double-click the file "Slack.indigoPlugin"
 * Follow the Indigo dialog and enable the plugin
 * The plugin should be visible in the Plugins drop-down menu as "Slack Notify"
-* Trouble?: Indigo help for the [installation process](http://wiki.indigodomo.com/doku.php?id=indigo_6_documentation:getting_started)
+* Trouble?: Indigo help for the [installation process](http://www.indigodomo.com/docs/getting_started)
 
 ## Configuration
 ###Configure Plugin
